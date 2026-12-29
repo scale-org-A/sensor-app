@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.env.*
+
+# backend
+apps/backend/target/
+apps/backend/.idea/
+
+# frontend
+apps/frontend/node_modules/
+apps/frontend/.next/
+apps/frontend/out/
+apps/frontend/.turbo/
